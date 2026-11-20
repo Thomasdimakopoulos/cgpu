@@ -1,5 +1,7 @@
 from openai import OpenAI
 
+import utils.transport
+import utils.session
 # Point the client to the local cgpu serve instance
 # The API key is required by the SDK but ignored by the server
 client = OpenAI(
